@@ -1,0 +1,35 @@
+# Dependencies
+**/node_modules/
+
+# Environment files and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Generated and build output
+**/dist/
+**/build/
+**/.cache/
+**/coverage/
+server/src/generated/prisma/
+uploads/
+
+# Local databases, dumps, and logs
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql.gz
+*.log
+
+# IDE and local tooling
+.idea/
+.vscode/
+**/.agents/
+**/.claude/
+**/.windsurf/
+.tmp-*/
+
+# Operating-system files
+Thumbs.db
+.DS_Store

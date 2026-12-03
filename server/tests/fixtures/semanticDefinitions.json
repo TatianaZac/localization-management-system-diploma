@@ -1,0 +1,147 @@
+{
+  "description": "Невеликий авторський контрольний набір, а не незалежний benchmark. Визначення і приклади написані англійською. expected=null означає недостатній контекст для вибору.",
+  "groups": [
+    {
+      "term": "bank",
+      "senses": [
+        {
+          "id": 1,
+          "translation": "банк",
+          "definition": "A financial institution that accepts deposits, provides loans and mortgages, and offers financial services.",
+          "example": "bank account"
+        },
+        {
+          "id": 2,
+          "translation": "берег",
+          "definition": "The sloping land along the edge of a river, lake, or stream.",
+          "example": "river bank"
+        }
+      ],
+      "cases": [
+        { "source": "The bank approved the mortgage.", "expected": 1 },
+        { "source": "The bank accepts deposits and provides loans.", "expected": 1 },
+        { "source": "Wild flowers grow on the bank beside the stream.", "expected": 2 },
+        { "source": "The bank was covered in mud after the flood.", "expected": 2 },
+        { "source": "Bank", "expected": null },
+        { "source": "Check the bank.", "expected": null },
+        { "source": "bank account", "expected": 1 }
+      ]
+    },
+    {
+      "term": "charge",
+      "senses": [
+        {
+          "id": 1,
+          "translation": "плата",
+          "definition": "An amount of money that must be paid for a service or purchase, such as a fee or cost.",
+          "example": "delivery charge"
+        },
+        {
+          "id": 2,
+          "translation": "заряд",
+          "definition": "Electrical energy stored in a battery that supplies power to an electronic device.",
+          "example": "battery charge"
+        }
+      ],
+      "cases": [
+        { "source": "There is an additional charge for this service.", "expected": 1 },
+        { "source": "The charge will be added to your monthly invoice.", "expected": 1 },
+        {
+          "source": "The remaining charge is enough to power the device for two hours.",
+          "expected": 2
+        },
+        { "source": "Charge", "expected": null },
+        { "source": "Check the charge.", "expected": null }
+      ]
+    },
+    {
+      "term": "port",
+      "senses": [
+        {
+          "id": 1,
+          "translation": "порт",
+          "definition": "A numbered network endpoint through which software applications exchange data using TCP or UDP.",
+          "example": "server port"
+        },
+        {
+          "id": 2,
+          "translation": "морський порт",
+          "definition": "A coastal harbor where ships dock to load and unload passengers or cargo.",
+          "example": "shipping port"
+        }
+      ],
+      "cases": [
+        { "source": "The firewall blocks connections to this port.", "expected": 1 },
+        { "source": "The application listens on port 8080.", "expected": 1 },
+        { "source": "The vessel entered the port to unload its cargo.", "expected": 2 },
+        { "source": "Port", "expected": null }
+      ]
+    },
+    {
+      "term": "cell",
+      "senses": [
+        {
+          "id": 1,
+          "translation": "клітина",
+          "definition": "The smallest structural and functional unit of a living organism, containing biological material.",
+          "example": "blood cell"
+        },
+        {
+          "id": 2,
+          "translation": "комірка",
+          "definition": "A rectangular space at the intersection of a row and a column in a spreadsheet or table.",
+          "example": "table cell"
+        }
+      ],
+      "cases": [
+        { "source": "The cell divides to produce two identical daughter units.", "expected": 1 },
+        { "source": "Enter a formula into the selected cell.", "expected": 2 },
+        { "source": "Cell", "expected": null }
+      ]
+    },
+    {
+      "term": "draft",
+      "senses": [
+        {
+          "id": 1,
+          "translation": "чернетка",
+          "definition": "A preliminary version of a written document that has not yet been finalized or published.",
+          "example": "save a draft"
+        },
+        {
+          "id": 2,
+          "translation": "протяг",
+          "definition": "A current of cold air entering an enclosed room through an opening such as a window or door.",
+          "example": "feel a draft"
+        }
+      ],
+      "cases": [
+        { "source": "The editor reviewed the draft before publication.", "expected": 1 },
+        { "source": "A cold draft came through the open window.", "expected": 2 },
+        { "source": "Draft", "expected": null }
+      ]
+    },
+    {
+      "term": "bank",
+      "description": "Визначення без жодного ручного прикладу",
+      "senses": [
+        {
+          "id": 1,
+          "translation": "банк",
+          "definition": "A financial institution that accepts deposits, provides loans and mortgages, and offers financial services.",
+          "example": ""
+        },
+        {
+          "id": 2,
+          "translation": "берег",
+          "definition": "The sloping land along the edge of a river, lake, or stream.",
+          "example": ""
+        }
+      ],
+      "cases": [
+        { "source": "The bank approved the mortgage.", "expected": 1 },
+        { "source": "Wild flowers grow on the bank beside the stream.", "expected": 2 }
+      ]
+    }
+  ]
+}

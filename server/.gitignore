@@ -1,0 +1,6 @@
+# Цей файл виключає серверні залежності, секрети, завантаження та згенерований Prisma Client із Git.
+
+node_modules
+.env
+uploads
+/src/generated/prisma

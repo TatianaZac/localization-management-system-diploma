@@ -1,0 +1,31 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/server.js",
+  "scripts": {
+    "test": "node scripts/runTestSummary.js",
+    "test:summary": "node scripts/runTestSummary.js",
+    "test:verbose": "npm run test:unit && npm run test:integration",
+    "test:unit": "node --test --test-concurrency=1 tests/glossaryMatching.test.js tests/localizationImport.test.js tests/projectStatistics.test.js tests/semanticTerminology.test.js tests/terminologyAnalysis.test.js tests/terminologyCheck.test.js tests/testDatabase.test.js tests/translationRevision.test.js",
+    "test:integration": "node scripts/runIntegrationTests.js",
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@huggingface/transformers": "^3.8.1",
+    "@prisma/adapter-pg": "^7.9.1",
+    "@prisma/client": "^7.9.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "pg": "^8.23.0",
+    "prisma": "^7.9.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
